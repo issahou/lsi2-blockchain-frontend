@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'real-estate-blockchain1';
+  title = 'RealEstate Rental dApp';
 }
